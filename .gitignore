@@ -1,0 +1,15 @@
+/out/
+/local/
+*.apk
+*.apk.*
+*.aab
+*.dll
+*.exe
+*.zip
+*.log
+*.jks
+*.keystore
+*.pfx
+*.dpapi
+.env
+.env.*
