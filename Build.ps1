@@ -2,7 +2,7 @@
 param(
     [Parameter(Mandatory)][string] $BaseApk,
     [Parameter(Mandatory)][string] $CecilDll,
-    [ValidateSet(49, 50, 51, 52, 53)][int] $Version = 53,
+    [ValidateSet(49, 50, 51, 52, 53, 54)][int] $Version = 54,
     [string] $OutputDirectory = (Join-Path $PSScriptRoot 'out')
 )
 
